@@ -36,6 +36,11 @@ Also: use ".." for range, and "x^y" for specific vals x and y only.
  
 ### The Data Repository
 
+From ci_hsc dir this works to see what files i've proc'd:
+
+`  py ../obs_subaru/bin/registryInfo.py DATA/registry.sqlite3
+`
+
 ### Single Frame Processing
 
 ### Coadd Processing
