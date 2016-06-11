@@ -1,5 +1,7 @@
 **_Welcome to the hscSphinx-MSSG version wiki!_**
 
+Accompanying GDoc: https://docs.google.com/document/d/1nVYmvO9RbKxWBTg8ZbkIS5TkxKCIZ5D9dyJ8vC5duN4/edit#
+
 # Making ci_hsc work
 
 ## This assumes all the LSST stack and then ci_hsc are properly installed 
@@ -41,9 +43,22 @@ From ci_hsc dir this works to see what files i've proc'd:
 `  py ../obs_subaru/bin/registryInfo.py DATA/registry.sqlite3
 `
 
+##### General info
+
+`hscProcessCcd.py` --> `processCcd.py` for the ci_hsc repo
+
+##### Making detrends
+
+These cmds don't seem to exist in the ci_hsc repo  (`reduceFlat.py, reduceBias.py` etc.)
+
 ### Single Frame Processing
 
+Getting a failure at the point of trying to get `processCcd.py` to run as they suggest (see GDoc for full error), syntax of the config file not right.
+
+
 ### Coadd Processing
+
+....
 
 ###
 ###
