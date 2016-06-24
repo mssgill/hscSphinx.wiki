@@ -19,8 +19,8 @@ They are, in order:
 - assembleCoadd.py
 - processCcd.py
 
-## Now we go to the Pipeline html doc 
-(This is the one i've forked and proc'd through sphinx, and am currently editing the Wiki of) 
+## Now we go to the Pipeline wiki html doc 
+(i.e. This one that is in a fork of the hscSphinx repo, was proc'd through sphinx)
 
 ### Background Information
 
@@ -53,8 +53,7 @@ These cmds don't seem to exist in the ci_hsc repo  (`reduceFlat.py, reduceBias.p
 
 ### Single Frame Processing
 
-Getting a failure at the point of trying to get `processCcd.py` to run as they suggest (see GDoc for full error), syntax of the config file not right.
-
+Needed to update some pkgs, so I did a git pull in the lsstsw folder 
 
 ### Coadd Processing
 
