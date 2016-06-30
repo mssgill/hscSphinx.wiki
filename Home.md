@@ -40,12 +40,14 @@ Also: use ".." for range, and "x^y" for specific vals x and y only.
 
 From ci_hsc dir this works to see what files i've proc'd:
 
-`  py ../obs_subaru/bin/registryInfo.py DATA/registry.sqlite3
-`
+    py ../obs_subaru/bin/registryInfo.py DATA/registry.sqlite3
+
 
 ##### General info
 
-`hscProcessCcd.py` --> `processCcd.py` for the ci_hsc repo
+    hscProcessCcd.py --> processCcd.py 
+
+for the ci_hsc repo
 
 ##### Making detrends
 
@@ -57,9 +59,26 @@ Needed to update some pkgs, so I did a git pull in the lsstsw folder.  (see Hipc
 
 Then this worked:
 
-    processCcd.py DATA --output /Users/m/fizzAndAstro/lsst/lsstsw/ci_hsc/DATA
+     processCcd.py DATA --output /Users/m/fizzAndAstro/lsst/lsstsw/ci_hsc/DATA
 
-### Coadd Processing
+On my system, this processed 17M of FITS files into ~6G of output proc'd files underneath this dir:
+
+    ci_hsc/DATA/00671
+
+### Coadd Processing 
+
+As part of trying to get the skyMap to show up, this cmd will execute:
+
+    py showVisitSkyMap.py DATA 0 903986 --showPatch
+
+partway, then lock up.
+
+This cmd:
+
+    makeDiscreteSkyMap.py   . --output /Users/m/fizzAndAstro/lsst/lsstsw/ci_hsc/DATA/
+
+has a conflict with a previous data dir already being there  (see Hipchat, 6/22/2016).
+
 
 ....
 
