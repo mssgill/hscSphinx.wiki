@@ -53,7 +53,11 @@ These cmds don't seem to exist in the ci_hsc repo  (`reduceFlat.py, reduceBias.p
 
 ### Single Frame Processing
 
-Needed to update some pkgs, so I did a git pull in the lsstsw folder 
+Needed to update some pkgs, so I did a git pull in the lsstsw folder.  (see Hipchat discussion of 6/14-15/2016).
+
+Then this worked:
+
+    processCcd.py DATA --output /Users/m/fizzAndAstro/lsst/lsstsw/ci_hsc/DATA
 
 ### Coadd Processing
 
